@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Smart Home IoT Control System</title>
+      <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+         }
+         body {
+            color: #0d0d0d;
+            background: #fff;
+            line-height: 1.6;
+            padding-bottom: 50px;
+         }
+         header {
+            padding: 40px 60px;
+            text-align: center;
+         }
+         header h1 {
+            font-size: 3rem;
+            color: #3b82f6;
+            margin-bottom: 10px;
+         }
+         header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+         }
+         .section {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+         }
+         .section h2 {
+            color: #3b82f6;
+            margin-bottom: 15px;
+            font-size: 2rem;
+         }
+         ul {
+            margin-left: 20px;
+         }
+         li {
+            margin-bottom: 8px;
+         }
+         table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+         }
+         table th,
+         table td {
+            padding: 10px;
+            border-bottom: 1px solid #333;
+         }
+         table th {
+            background: #ffffff;
+            color: #3b82f6;
+            text-align: left;
+         }
+         footer {
+            text-align: center;
+            opacity: 0.5;
+            margin-top: 50px;
+         }
+         img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 5px;
+         }
+         .badge {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-right: 8px;
+            margin-bottom: 8px;
+         }
+         .tech-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+         }
+      </style>
+   </head>
+   <body>
+      <header>
+         <h1>Smart Home IoT Control System</h1>
+         <p>ESP32-based home automation with real-time control & environmental monitoring</p>
+      </header>
+
+      <section class="section">
+         <h2>Overview</h2>
+         <p>
+            A full-stack IoT home automation system featuring secure authentication, real-time
+            device control, intelligent timer scheduling, and environmental monitoring. Built with
+            ESP32 microcontroller and modern web technologies, this project demonstrates
+            professional-grade embedded systems development with seamless cloud integration via MQTT
+            protocol. For project report
+            <a download="" href="ProjectReportFinalV5.pdf"> Click Here! </a>
+         </p>
+      </section>
+
+      <section class="section">
+         <img src="demo.jpg" alt="" />
+         <img src="login.png" alt="" />
+         <img src="header.png" alt="" />
+         <img src="switches.png" alt="" />
+      </section>
+
+      <section class="section">
+         <h2>Technologies Used</h2>
+         <ul>
+            <li><strong>ESP32 Microcontroller</strong> – Main controller with WiFi capability</li>
+            <li><strong>Arduino C++</strong> – Embedded firmware development</li>
+            <li><strong>MQTT Protocol</strong> – Real-time bidirectional communication</li>
+            <li><strong>HiveMQ Cloud</strong> – Secure MQTT broker with TLS/SSL encryption</li>
+            <li><strong>DHT22 Sensor</strong> – Temperature and humidity monitoring</li>
+            <li><strong>4-Channel Relay Module</strong> – Device control interface</li>
+            <li><strong>JavaScript (Vanilla)</strong> – Frontend logic without frameworks</li>
+            <li><strong>MQTT.js</strong> – WebSocket client for browser</li>
+            <li><strong>HTML5 & CSS3</strong> – Responsive UI with dark/light themes</li>
+            <li><strong>ArduinoJson</strong> – Data serialization for ESP32</li>
+            <li><strong>Firebase Hosting</strong> – Web application deployment</li>
+         </ul>
+      </section>
+
+      <section class="section">
+         <h2>Key Features</h2>
+         <ul>
+            <li>🔐 Secure authentication system with ESP32-based credential validation</li>
+            <li>🎛️ Real-time control of 4 relay channels for home appliances</li>
+            <li>⏰ Smart timer functionality with programmable schedules (up to 24 hours)</li>
+            <li>🌡️ Environmental monitoring with DHT22 sensor (temperature & humidity)</li>
+            <li>🚨 Temperature threshold alerts with buzzer notification</li>
+            <li>💾 Persistent credential storage in ESP32 flash memory</li>
+            <li>🌓 Dark/light theme toggle with preference persistence</li>
+            <li>📱 Fully responsive design for desktop and mobile devices</li>
+            <li>⚡ Sub-200ms response time for relay control</li>
+            <li>🔄 Auto-reconnect on connection loss</li>
+            <li>👥 Multi-user support with session management</li>
+         </ul>
+      </section>
+
+      <section class="section">
+         <h2>System Architecture</h2>
+         <table>
+            <tr>
+               <th>Layer</th>
+               <th>Components</th>
+            </tr>
+            <tr>
+               <td>Hardware</td>
+               <td>ESP32, 4-Channel Relay Module, DHT22 Sensor, Active Buzzer</td>
+            </tr>
+            <tr>
+               <td>Embedded Firmware</td>
+               <td>WiFiClientSecure, PubSubClient, Preferences API, DHT Library</td>
+            </tr>
+            <tr>
+               <td>Communication</td>
+               <td>MQTT over WebSocket (WSS), TLS/SSL Encryption, JSON Messages</td>
+            </tr>
+            <tr>
+               <td>Cloud Services</td>
+               <td>HiveMQ Cloud Broker (Port 8883/8884)</td>
+            </tr>
+            <tr>
+               <td>Frontend</td>
+               <td>HTML5, CSS3, Vanilla JavaScript, MQTT.js</td>
+            </tr>
+            <tr>
+               <td>Deployment</td>
+               <td>Firebase Hosting</td>
+            </tr>
+         </table>
+      </section>
+
+      <section class="section">
+         <h2>MQTT Topic Structure</h2>
+         <table>
+            <tr>
+               <th>Topic</th>
+               <th>Purpose</th>
+            </tr>
+            <tr>
+               <td>home/relay[1-4]</td>
+               <td>Individual relay control commands (ON/OFF)</td>
+            </tr>
+            <tr>
+               <td>home/status</td>
+               <td>Device status updates and confirmations</td>
+            </tr>
+            <tr>
+               <td>home/auth</td>
+               <td>Authentication request from web interface</td>
+            </tr>
+            <tr>
+               <td>home/auth/response</td>
+               <td>Authentication validation results</td>
+            </tr>
+            <tr>
+               <td>home/credentials/change</td>
+               <td>Credential update requests</td>
+            </tr>
+            <tr>
+               <td>home/timer/set</td>
+               <td>Timer configuration and activation</td>
+            </tr>
+            <tr>
+               <td>home/timer/cancel</td>
+               <td>Timer cancellation commands</td>
+            </tr>
+            <tr>
+               <td>home/timer/status</td>
+               <td>Active timer state updates (every second)</td>
+            </tr>
+            <tr>
+               <td>home/sensor/data</td>
+               <td>Temperature and humidity readings</td>
+            </tr>
+            <tr>
+               <td>home/alert/status</td>
+               <td>Temperature alert notifications</td>
+            </tr>
+         </table>
+      </section>
+
+      <section class="section">
+         <h2>Core Functionalities</h2>
+         <table>
+            <tr>
+               <th>Feature</th>
+               <th>Implementation</th>
+            </tr>
+            <tr>
+               <td>Authentication Flow</td>
+               <td>Session-based validation with unique IDs, credential storage in ESP32 flash</td>
+            </tr>
+            <tr>
+               <td>Relay Control</td>
+               <td>MQTT publish/subscribe with state synchronization, manual override support</td>
+            </tr>
+            <tr>
+               <td>Timer System</td>
+               <td>
+                  Non-blocking timers using millis(), automatic relay shutoff, countdown display
+               </td>
+            </tr>
+            <tr>
+               <td>Environmental Monitoring</td>
+               <td>1Hz sensor polling, threshold-based alerts, real-time data streaming</td>
+            </tr>
+            <tr>
+               <td>Alert System</td>
+               <td>Buzzer activation on temperature threshold, visual banner in web UI</td>
+            </tr>
+            <tr>
+               <td>State Persistence</td>
+               <td>
+                  Credentials stored in NVS (Non-Volatile Storage), theme preferences in cookies
+               </td>
+            </tr>
+         </table>
+      </section>
+
+      <section class="section">
+         <h2>Performance Metrics</h2>
+         <ul>
+            <li><strong>Response Time:</strong> <200ms for relay control commands</li>
+            <li><strong>Sensor Update Rate:</strong> 1Hz (1 second intervals)</li>
+            <li><strong>Timer Precision:</strong> ±1 second accuracy</li>
+            <li><strong>MQTT Throughput:</strong> 10+ messages/second capability</li>
+            <li><strong>Connection Stability:</strong> Auto-reconnect with 2-second retry</li>
+            <li>
+               <strong>Concurrent Sessions:</strong> Multiple simultaneous web clients supported
+            </li>
+         </ul>
+      </section>
+
+      <section class="section">
+         <h2>Security Features</h2>
+         <ul>
+            <li>TLS/SSL encrypted MQTT communication (Port 8883)</li>
+            <li>Password-protected HiveMQ Cloud broker</li>
+            <li>Session-based authentication with timeout handling</li>
+            <li>No plaintext password transmission</li>
+            <li>Credential storage in encrypted ESP32 flash memory</li>
+            <li>CORS-protected web interface</li>
+         </ul>
+      </section>
+
+      <section class="section">
+         <h2>Technical Stack Summary</h2>
+         <div class="tech-grid">
+            <span class="badge">ESP32</span>
+            <span class="badge">Arduino C++</span>
+            <span class="badge">MQTT</span>
+            <span class="badge">WebSocket</span>
+            <span class="badge">TLS/SSL</span>
+            <span class="badge">DHT22</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">HTML5</span>
+            <span class="badge">CSS3</span>
+            <span class="badge">JSON</span>
+            <span class="badge">HiveMQ</span>
+            <span class="badge">Firebase</span>
+            <span class="badge">IoT</span>
+            <span class="badge">Real-Time Systems</span>
+         </div>
+      </section>
+
+      <section class="section">
+         <h2>Use Cases</h2>
+         <ul>
+            <li>Home lighting automation with scheduled control</li>
+            <li>HVAC management with environmental triggers</li>
+            <li>Appliance timers (fans, heaters, water pumps)</li>
+            <li>Safety monitoring with temperature alerts</li>
+            <li>Remote device management from anywhere with internet</li>
+            <li>Energy-efficient scheduling for cost savings</li>
+         </ul>
+      </section>
+
+      <section class="section">
+         <h2>Future Enhancements</h2>
+         <ul>
+            <li>Voice assistant integration (Alexa, Google Home)</li>
+            <li>Historical data logging and analytics dashboard</li>
+            <li>Energy consumption monitoring with current sensors</li>
+            <li>Geofencing-based automation (auto-on when home)</li>
+            <li>Mobile app with push notifications</li>
+            <li>Calendar-based scheduling with recurring events</li>
+            <li>Multi-language support</li>
+            <li>Integration with weather API for smart automation</li>
+         </ul>
+      </section>
+
+      <footer>
+         <p>© 2025 Smart Home IoT Control System</p>
+      </footer>
+   </body>
+</html>

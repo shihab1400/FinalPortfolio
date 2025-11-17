@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Netflix Clone Project</title>
+      <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+         }
+         body {
+            color: #0d0d0d;
+            background: #fff;
+            line-height: 1.6;
+            padding-bottom: 50px;
+         }
+         header {
+            padding: 40px 60px;
+            text-align: center;
+         }
+         header h1 {
+            font-size: 3rem;
+            color: #e50914;
+            margin-bottom: 10px;
+         }
+         header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+         }
+         .section {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+         }
+         .section h2 {
+            color: #e50914;
+            margin-bottom: 15px;
+            font-size: 2rem;
+         }
+         ul {
+            margin-left: 20px;
+         }
+         li {
+            margin-bottom: 8px;
+         }
+         table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+         }
+         table th,
+         table td {
+            padding: 10px;
+            border-bottom: 1px solid #333;
+         }
+         table th {
+            background: #ffffff;
+            color: #e50914;
+            text-align: left;
+         }
+         footer {
+            text-align: center;
+            opacity: 0.5;
+            margin-top: 50px;
+         }
+
+         img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 5px;
+         }
+      </style>
+   </head>
+   <body>
+      <header>
+         <h1>Netflix Clone Project</h1>
+         <p>A modern streaming UI built with React, Firebase & TMDB API</p>
+      </header>
+
+      <section class="section">
+         <h2>Overview</h2>
+         <p>
+            This project is a fully functional Netflix-style streaming application built using
+            modern web technologies. It replicates Netflix's interface, integrates dynamic movie
+            data, and includes real user authentication. To visit the project
+            <a target="_blank" href="https://netflix-clone-acf56.firebaseapp.com/">Click Here!</a>
+         </p>
+      </section>
+
+      <section class="section">
+         <img src="Signin.png" alt="" />
+         <img src="Signup.png" alt="" />
+         <img src="header.png" alt="" />
+         <img src="body.png" alt="" />
+      </section>
+
+      <section class="section">
+         <h2>Technologies Used</h2>
+         <ul>
+            <li><strong>React.js</strong> – Component-based UI development</li>
+            <li>
+               <strong>Firebase Authentication & Database</strong> – Login, registration, and user
+               data handling
+            </li>
+            <li><strong>TMDB API</strong> – Fetching real-time movie data</li>
+            <li><strong>Git & GitHub</strong> – Version control and project hosting</li>
+            <li><strong>CSS / Custom Styling</strong> – Modern Netflix-like UI</li>
+         </ul>
+      </section>
+
+      <section class="section">
+         <h2>Project Features</h2>
+         <ul>
+            <li>User login & registration with Firebase</li>
+            <li>Protected routes for authenticated pages</li>
+            <li>Dynamic categories like Trending, Top Rated, Action, Comedy, etc.</li>
+            <li>Netflix-style banner and horizontal movie rows</li>
+            <li>Responsive for all screen sizes</li>
+         </ul>
+      </section>
+
+      <section class="section">
+         <h2>Main Components</h2>
+         <table>
+            <tr>
+               <th>Component</th>
+               <th>Description</th>
+            </tr>
+            <tr>
+               <td>Navbar / Header</td>
+               <td>Navigation bar with logo and profile</td>
+            </tr>
+            <tr>
+               <td>Banner</td>
+               <td>Displays a featured movie dynamically</td>
+            </tr>
+            <tr>
+               <td>MovieRow</td>
+               <td>Horizontal list of movies for each category</td>
+            </tr>
+            <tr>
+               <td>MovieCard</td>
+               <td>Shows individual movie posters</td>
+            </tr>
+            <tr>
+               <td>Auth Forms</td>
+               <td>Login and registration using Firebase</td>
+            </tr>
+            <tr>
+               <td>ProtectedRoute</td>
+               <td>Restricts access unless the user is logged in</td>
+            </tr>
+            <tr>
+               <td>Firebase Config</td>
+               <td>Handles Firebase setup and services</td>
+            </tr>
+            <tr>
+               <td>API Service</td>
+               <td>Centralized TMDB API request handling</td>
+            </tr>
+         </table>
+      </section>
+
+      <footer>
+         <p>© 2025 Netflix Clone Project</p>
+      </footer>
+   </body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Netflix Clone Project</title>
+      <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+         }
+         body {
+            color: #0d0d0d;
+            background: #fff;
+            line-height: 1.6;
+            padding-bottom: 50px;
+         }
+         header {
+            padding: 40px 60px;
+            text-align: center;
+         }
+         header h1 {
+            font-size: 3rem;
+            color: #e50914;
+            margin-bottom: 10px;
+         }
+         header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+         }
+         .section {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+         }
+         .section h2 {
+            color: #e50914;
+            margin-bottom: 15px;
+            font-size: 2rem;
+         }
+         ul {
+            margin-left: 20px;
+         }
+         li {
+            margin-bottom: 8px;
+         }
+         table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+         }
+         table th,
+         table td {
+            padding: 10px;
+            border-bottom: 1px solid #333;
+         }
+         table th {
+            background: #ffffff;
+            color: #e50914;
+            text-align: left;
+         }
+         footer {
+            text-align: center;
+            opacity: 0.5;
+            margin-top: 50px;
+         }
+
+         img {
+            width: 400px;
+            border-radius: 12px;
+            margin: 40px auto;
+            display: block;
+         }
+
+         section div {
+            margin-bottom: 100px;
+         }
+      </style>
+   </head>
+   <body>
+      <header>
+         <h1>Games</h1>
+         <p>Games with modern and interactive UI</p>
+      </header>
+
+      <section class="section">
+         <div>
+            <h2>Color Game</h2>
+            <p>
+               RanColor is an interactive web-based color matching game built using HTML, CSS, and
+               JavaScript. The game generates a grid of randomly colored blocks, and the player's
+               goal is to select two blocks that visually match as closely as possible. The system
+               calculates the similarity between the selected colors using an RGB-based scoring
+               algorithm, showing both the match percentage and running average score. The project
+               features smooth interactions, hover animations, sound effects, and a clean UI. A
+               scoreboard tracks Best Match and Best Average across rounds, while a “Try Again”
+               button lets players reset the grid for a fresh challenge. This mini-project
+               demonstrates DOM manipulation, dynamic UI rendering, event handling, RGB color
+               comparison logic, and simple game-state management. To visit the project
+               <a target="_blank" href="https://shihab1400.github.io/randomColorGameFinalV/"
+                  >Click Here!</a
+               >
+            </p>
+            <img src="color.png" alt="" />
+         </div>
+
+         <div>
+            <h2>Visual Sorting Algorithm</h2>
+            <p>
+               This project is an interactive Sorting Algorithm Visualizer built from scratch using
+               vanilla JavaScript, HTML, and CSS. It provides a clear, visual representation of how
+               classic algorithms like Bubble Sort, Selection Sort, and Insertion Sort operate. The
+               interface is responsive and includes interactive controls to adjust both the
+               animation speed and the data set size (the number of bars).
+            </p>
+            <h3>Key Features</h3>
+            <ul>
+               <li>
+                  <strong>Algorithm Visualization:</strong> Implements and animates three different
+                  sorting algorithms:
+                  <ul>
+                     <li>Bubble Sort</li>
+                     <li>Selection Sort</li>
+                     <li>Insertion Sort</li>
+                  </ul>
+               </li>
+               <li>
+                  <strong>Interactive Controls:</strong> Users can dynamically change the sorting
+                  parameters:
+                  <ul>
+                     <li>
+                        <strong>Speed Control:</strong> A slider adjusts the
+                        <code>setInterval</code> time to speed up or slow down the animation.
+                     </li>
+                     <li>
+                        <strong>Data Size:</strong> A slider controls the number of bars in the
+                        array, regenerating a new random set on change.
+                     </li>
+                  </ul>
+               </li>
+               <li>
+                  <strong>State Management:</strong> All buttons and sliders are intelligently
+                  disabled during the sorting process to prevent user errors and ensure the
+                  animation completes.
+               </li>
+               <li>
+                  <strong>Responsive Design:</strong> The layout and bar widths adapt to different
+                  screen sizes, making it fully usable on both mobile and test.
+               </li>
+            </ul>
+
+            <h3>Technologies Used</h3>
+            <ul class="tech-stack-list">
+               <li>HTML5 (for structure)</li>
+               <li>CSS3 (for styling and media queries)</li>
+               <li>Vanilla JavaScript (for all DOM manipulation, logic, and animation)</li>
+            </ul>
+
+            <p style="margin-top: 40px">
+               To visit the project
+               <a target="_blank" href="https://shihab1400.github.io/vsa3.0/">Click Here!</a>
+            </p>
+
+            <img src="vsa.png" alt="" style="margin-top: 40px" />
+         </div>
+
+         <div>
+            <h2>Dicee</h2>
+            <p>
+               This project is a responsive two-player dice game called "Dicee 3.0," built with
+               vanilla JavaScript, HTML, and CSS. Players roll dice to score points based on the
+               difference between their roll and their opponent's. It features customizable player
+               names, a special "Double Roll" points system for added chance, and multiple play
+               modes, including simulating 1,000 rolls at once. The UI is interactive, with a pop-up
+               rules modal and emojis that dynamically change based on the score. To visit the
+               project
+               <a target="_blank" href="https://shihab1400.github.io/dicee3.0/">Click Here!</a>
+            </p>
+            <img src="dice.png" alt="" />
+         </div>
+      </section>
+
+      <footer>
+         <p>© 2025 Creative Games</p>
+      </footer>
+   </body>
+</html>
